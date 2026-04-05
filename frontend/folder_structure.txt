@@ -1,0 +1,37 @@
+📦 Heart-Disease-Oral-Cancer
+│
+├── 📂 backend
+│   ├── 📂 models
+│   │   ├── 📜 heart_failure_rf_model.pkl
+│   │   └── 📜 oral_cancer_model.h5
+│   │
+│   ├── 📂 routes
+│   │   ├── 📜 chatbot.py
+│   │   ├── 📜 heart.py
+│   │   └── 📜 oral.py
+│   │
+│   ├── 📜 main.py
+│   ├── 📜 db.py
+│   ├── 📜 config.py
+│   └── 📜 models_loader.py
+│       
+│
+├── 📂 frontend
+│   ├── 📜 index.html
+│   ├── 📂 src
+│   │   ├── 📂 components
+│   │   ├── 📂 pages
+│   │   └── 📂 services
+│   │       └── 📜 api.js
+│   │
+│   ├── 📜 package.json
+│   ├── 📜 vite.config.js
+│   └── 📜 .env.example
+│
+├── 📂 models
+│   ├── 📜 heart_failure_rf_model.pkl
+│   └── 📜 oral_cancer_model.h5
+│
+├── 📜 requirements.txt
+├── 📜 README.md
+└── 📜 .gitignore
