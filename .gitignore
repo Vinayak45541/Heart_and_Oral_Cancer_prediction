@@ -2,7 +2,7 @@
 Thumbs.db
 
 .env
-.env.*
+!.env.example
 
 *.log
 
@@ -26,6 +26,3 @@ dump/
 
 .vscode/
 .idea/
-
-*.h5
-*.pkl
